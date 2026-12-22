@@ -1,0 +1,6 @@
+{
+  "name": "BaradO",
+  "description": "100% plant-based protein bars and shakes crafted for bold botanical flavor. Explore interactive flavor profiles, nutrition facts, and drop subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

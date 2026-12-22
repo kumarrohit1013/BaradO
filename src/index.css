@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors */
+  --color-accent: #C8FF3D;
+  --color-on-accent: #151F00;
+  --color-success: #154D2E;
+  --color-on-success: #FFFFFF;
+  --color-warning: #A36200;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #00351B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #154D2E;
+  --color-light-on-primary-container: #B6F0C5;
+  --color-light-secondary: #4D6700;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #BEF532;
+  --color-light-on-secondary-container: #151F00;
+  --color-light-tertiary: #501B23;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #6B3138;
+  --color-light-on-tertiary-container: #FFDADB;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FCF9F2;
+  --color-light-on-background: #1C1C18;
+  --color-light-surface: #FCF9F2;
+  --color-light-surface-dim: #DCDAD3;
+  --color-light-surface-bright: #FCF9F2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EC;
+  --color-light-surface-container: #F0EEE7;
+  --color-light-surface-container-high: #EBE8E1;
+  --color-light-surface-container-highest: #E5E2DB;
+  --color-light-on-surface: #1C1C18;
+  --color-light-surface-variant: #DCE5DB;
+  --color-light-on-surface-variant: #414942;
+  --color-light-outline: #717971;
+  --color-light-outline-variant: #C0C9BF;
+  --color-light-inverse-surface: #31312C;
+  --color-light-inverse-on-surface: #F3F0EA;
+  --color-light-inverse-primary: #9AD4AA;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-title: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-label: "Red Hat Mono", ui-monospace, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  /* Transitions */
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer utilities {
+  .neo-shadow {
+    box-shadow: 4px 4px 0px #1C1C18;
+  }
+  .neo-shadow-sm {
+    box-shadow: 2px 2px 0px #1C1C18;
+  }
+  .neo-shadow-lg {
+    box-shadow: 6px 6px 0px #1C1C18;
+  }
+  .neo-shadow-accent {
+    box-shadow: 5px 5px 0px #C8FF3D;
+  }
+  .text-display-lg {
+    font-size: 64px;
+    line-height: 68px;
+    letter-spacing: -1.5px;
+    font-weight: 700;
+  }
+  .text-display-lg-mobile {
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: -0.6px;
+    font-weight: 700;
+  }
+  .text-display-md {
+    font-size: 48px;
+    line-height: 54px;
+    letter-spacing: -1px;
+    font-weight: 700;
+  }
+  .text-display-md-mobile {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.4px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-headline-lg-mobile {
+    font-size: 26px;
+    line-height: 32px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-title-lg {
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+dialog::backdrop {
+  background-color: rgba(28, 28, 24, 0.5);
+  backdrop-filter: blur(2px);
+}
